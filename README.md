@@ -13,6 +13,8 @@ and where you're over-provisioned — without ever touching the cluster.
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Read-only](https://img.shields.io/badge/cluster-read--only-success)
 
+Built by **Nachiket@A** · [github.com/devaiops15](https://github.com/devaiops15)
+
 </div>
 
 ---
@@ -137,6 +139,10 @@ docs/                 SETUP · RBAC · DEVELOPING
 [Bubble Tea](https://github.com/charmbracelet/bubbletea) ·
 [Lip Gloss](https://github.com/charmbracelet/lipgloss)
 
+## Author
+
+**Nachiket@A** — [github.com/devaiops15](https://github.com/devaiops15)
+
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT © Nachiket@A — see [LICENSE](LICENSE).

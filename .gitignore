@@ -1,0 +1,22 @@
+# Compiled binaries
+/capview
+*.exe
+*.out
+
+# Go build/test artifacts
+/bin/
+/dist/
+*.test
+coverage.out
+
+# Local cluster config — never commit kubeconfigs or saved-cluster files
+*.kubeconfig
+capview.kubeconfig
+.capview.yaml
+kubeconfig
+*.kube.yaml
+
+# Editor
+.vscode/
+.idea/
+*.swp

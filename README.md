@@ -114,6 +114,11 @@ saved cluster → default kube resolution**.
 The only API calls made: `nodes.list`, `pods.list`, `nodemetrics.list`,
 `podmetrics.list`. For a dedicated least-privilege identity instead of admin
 creds, apply the `get`/`list`/`watch`-only role in [docs/RBAC.md](docs/RBAC.md).
+# APP SNAP
+
+![app VIEW](/k8s-capview/docs/APP-VIEW.png)
+![OVERVIEW](/k8s-capview/docs/OVERVIEW.png)
+
 
 ## Documentation
 
